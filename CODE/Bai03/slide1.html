@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Slide 1</title>
+
+    <style>
+        body {
+            width: 500px;
+            margin: 20px auto;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* Hình banner */
+        .banner {
+            width: 500px;
+            height: auto;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #ccc;
+        }
+
+        /* Thanh điều hướng */
+        .navigation {
+            margin: 5px 0;
+        }
+
+        .navigation img {
+            width: 25px;
+            height: 25px;
+            margin-right: 4px;
+        }
+
+        /* Hàng thumbnail */
+        .thumbnails {
+            display: flex;
+            gap: 3px;
+            margin: 5px 0;
+        }
+
+        .thumbnails img {
+            width: 48px;
+            height: 35px;
+            object-fit: cover;
+        }
+
+        /* Ảnh lớn */
+        .main-image {
+            width: 360px;
+            height: auto;
+            display: block;
+        }
+
+        /* Chú thích */
+        .caption {
+            font-size: 9px;
+            font-style: italic;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <img src="/HinhAnh/fiddler.jpg" class="banner">
+
+    <hr>
+
+    <!-- Nút điều hướng -->
+    <div class="navigation">
+
+        <!-- Home -->
+        <a href="/CODE/Bai03/Home.html">
+            <img src="/HinhAnh/home.jpg" alt="Home">
+        </a>
+
+        <!-- Slide trước -->
+        <a href="slide6.html">
+            <img src="/HinhAnh/start.jpg" alt="start">
+        </a>
+
+        <!-- Slide hiện tại -->
+        <a href="/HinhAnh/slide1.jpg">
+            <img src="/HinhAnh/back.jpg" alt="Slide 1">
+        </a>
+
+        <!-- Slide tiếp theo -->
+        <a href="/HinhAnh/slide2.jpg">
+            <img src="/HinhAnh/forward.jpg" alt="Next">
+        </a>
+
+        <!-- End -->
+        <a href="/HinhAnh/slide6.jpg">
+            <img src="/HinhAnh/end.jpg" alt="Last">
+        </a>
+
+    </div>
+
+    <!-- Các ảnh nhỏ -->
+    <div class="thumbnails">
+
+        <a href="/HinhAnh/slide1.jpg">
+            <img src="/HinhAnh/slide1.jpg" alt="Slide 1">
+        </a>
+
+        <a href="/HinhAnh/slide2.jpg">
+            <img src="/HinhAnh/slide2.jpg" alt="Slide 2">
+        </a>
+
+        <a href="/HinhAnh/slide3.jpg">
+            <img src="/HinhAnh/slide3.jpg" alt="Slide 3">
+        </a>
+
+        <a href="/HinhAnh/slide4.jpg">
+            <img src="/HinhAnh/slide4.jpg" alt="Slide 4">
+        </a>
+
+        <a href="/HinhAnh//slide5.jpg">
+            <img src="/HinhAnh/slide5.jpg" alt="Slide 5">
+        </a>
+
+        <a href="/HinhAnh/slide6.jpg">
+            <img src="/HinhAnh/slide6.jpg" alt="Slide 6">
+        </a>
+
+    </div>
+
+    <!-- Ảnh chính của Slide 1 -->
+    <img src="/HinhAnh/slide1.jpg" class="main-image" alt="Slide 1">
+
+    <!-- Chú thích -->
+    <p class="caption">
+        Do You Love Me? song by Perch Ismail and Thomas Gates
+    </p>
+
+</body>
+</html>

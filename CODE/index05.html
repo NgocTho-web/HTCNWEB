@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập Table HTML</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 30px;
+        }
+
+        /* Styling chung cho các bảng */
+        table {
+            border-collapse: collapse;
+            margin-bottom: 40px;
+            background-color: #fff;
+        }
+
+        td, th {
+            border: 1px solid #777;
+            padding: 4px 8px;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .title {
+            text-align: center;
+            font-weight: normal;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        /* BẢNG 1 */
+        .table1 {
+            margin: 0 auto;
+        }
+        .table1 th {
+            font-weight: bold;
+            text-align: center;
+        }
+        .table1 td.screen-col {
+            font-weight: bold;
+            text-align: center;
+            width: 80px;
+        }
+
+        /* BẢNG 2 */
+        .table2-container {
+            width: 100%;
+        }
+        .table2 {
+            width: 100%;
+            border: 2px solid #551A8B; /* Đường viền ngoài màu tím */
+        }
+        .table2 th {
+            font-weight: bold;
+        }
+        .table2 td {
+            font-size: 14px;
+        }
+        .time-col {
+            font-weight: bold;
+            white-space: nowrap;
+            width: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h3 style="color: #2F65A2;">Bài 5. Table</h3>
+
+    <!-- BẢNG 1: Classic Movie Day -->
+    <div class="title">Classic Movie Day</div>
+    <table class="table1">
+        <tr>
+            <td></td>
+            <th>5 pm</th>
+            <th>7 pm</th>
+            <th>9 pm</th>
+            <th>11 pm</th>
+        </tr>
+        <tr>
+            <td class="screen-col">Screen one</td>
+            <td>Star Wars</td>
+            <td>Empire Strikes Back</td>
+            <td>Return of the Jedi</td>
+            <td>The Exorcist</td>
+        </tr>
+        <tr>
+            <td class="screen-col">Screen two</td>
+            <td colspan="2">Dances with Wolves</td>
+            <td colspan="2">Gone With the Wind</td>
+        </tr>
+        <tr>
+            <td class="screen-col">Screen three</td>
+            <td colspan="2">2001: A Space Odyssey</td>
+            <td>The Conversation</td>
+            <td>5 Easy Pieces</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- BẢNG 2: All time list in central -->
+    <div class="title">All time list in central</div>
+    <table class="table2">
+        <thead>
+            <tr>
+                <th class="time-col">Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wenesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+                <th>Sunday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 6:00 -->
+            <tr>
+                <td class="time-col">6:00</td>
+                <td colspan="7">National news</td>
+            </tr>
+            <!-- 6:30 -->
+            <tr>
+                <td class="time-col">6:30</td>
+                <td colspan="7">Local News</td>
+            </tr>
+            <!-- 7:00 & 7:30 -->
+            <tr>
+                <td class="time-col">7:00</td>
+                <td rowspan="2">Opera Fest</td>
+                <td rowspan="2">Radio U</td>
+                <td rowspan="2">Science</td>
+                <td rowspan="2">The living world</td>
+                <td>Word Play</td>
+                <td>Agri Week</td>
+                <td rowspan="2">Flok Fest</td>
+            </tr>
+            <tr>
+                <td class="time-col">7:30</td>
+                <td>Brain Stew</td>
+                <td>Bismark Forum</td>
+            </tr>
+            <!-- 8:00 - 9:30 -->
+            <tr>
+                <td class="time-col">8:00</td>
+                <td rowspan="4" colspan="4">The Class musical connection</td>
+                <td>Old time Radio</td>
+                <td rowspan="4">Saturday Nite Jazz</td>
+                <td rowspan="4">The Indie Connection</td>
+            </tr>
+            <tr>
+                <td class="time-col">8:30</td>
+                <td>The Inner Mind</td>
+            </tr>
+            <tr>
+                <td class="time-col">9:00</td>
+                <td>Open Mike Nite</td>
+            </tr>
+            <tr>
+                <td class="time-col">9:30</td>
+                <td>Relax</td>
+            </tr>
+            <!-- 10:00 -->
+            <tr>
+                <td class="time-col">10:00</td>
+                <td colspan="7">World News Feed</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
